@@ -1,0 +1,8 @@
+{
+  "name": "SevaSathi",
+  "description": "Trusted home appliance repair and electrician booking service for Vaishali and Chapra districts in Bihar, available in Hindi and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
